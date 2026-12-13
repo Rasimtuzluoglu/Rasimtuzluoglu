@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/hero.png" width="100%" alt="Rasim Tuzluoğlu — Backend Engineer, Hatay" />
+  <img src="./assets/hero.png" width="100%" alt="Rasim Tuzluoğlu — Junior Full Stack Developer" />
 
   <br/>
 
