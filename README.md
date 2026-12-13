@@ -78,6 +78,12 @@ Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **
 - **On-premise öncelikli.** Verinin müşteride kaldığı, dış servise bağımlı olmayan kurulumlar.
 - **Tek komutla ayağa kalkmalı.** `docker compose up` dışında bir adım bırakmamaya çalışıyorum.
 
+### Neden on-premise?
+
+Küçük işletmelerin çoğu, verisini bir bulut sağlayıcıya taşımak istemiyor; istese de bunun maliyetini ve riskini yönetecek ekibi yok. Ben bu boşluğa çalışıyorum: kendi sunucusunda çalışan, kurulumu tek komut olan, sahibinin anlayabileceği sistemler.
+
+Bu bir teknoloji tercihi değil, **kapsam tercihi**. Daha az özellik, daha az bağımlılık, daha uzun ömür.
+
 ---
 
 ## Teknolojiler
