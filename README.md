@@ -1,162 +1,121 @@
- <div align="center">
+<div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Rasim%20Tuzluo%C4%9Flu&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Yaz%C4%B1l%C4%B1mla%20ger%C3%A7ek%20problemlere%20%C3%A7%C3%B6z%C3%BCm&descSize=16&descAlignY=60&descColor=BFDBFE" width="100%" alt="Rasim Tuzluoğlu profil bannerı" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:172554,100:2563EB&height=210&section=header&text=Rasim%20Tuzluo%C4%9Flu&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Backend%20%C2%B7%20Java%20%26%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=16&descAlignY=58&descColor=BFDBFE" width="100%" alt="Rasim Tuzluoğlu" />
 
-  <h2>Merhaba, ben Rasim! 👋</h2>
+  <br/>
 
-  <p>
-    <b>Yazılım Geliştirici</b> · Backend · İş Uygulamaları
-  </p>
+  <b>Küçük ve orta ölçekli işletmelerin iş süreçlerini dijitalleştiren, kendi sunucusunda çalışan uygulamalar geliştiriyorum.</b>
 
-  <p>
-    Gerçek ihtiyaçlara yönelik, sürdürülebilir ve kullanıcı dostu yazılımlar geliştiriyorum.
-  </p>
+  <br/><br/>
 
-  <a href="https://github.com/Rasimtuzluoglu">
-    <img src="https://img.shields.io/badge/GitHub-Profilim-181717?style=for-the-badge&logo=github" alt="GitHub profilim" />
-  </a>
-  <a href="https://www.linkedin.com/in/rasimtuzluoglu311/">
-    <img src="https://img.shields.io/badge/LinkedIn-Bağlantı-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profilim" />
-  </a>
+  <a href="https://github.com/Rasimtuzluoglu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profili" /></a>
+  <a href="https://www.linkedin.com/in/rasimtuzluoglu311/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profili" /></a>
 
 </div>
 
 ---
 
-## 👨‍💻 Hakkımda
+### Şu an
 
-Yazılım geliştirme, backend mimarisi, veritabanı tasarımı ve iş süreçlerini dijitalleştiren uygulamalarla ilgileniyorum.
+**RasPel ERP** üzerinde çalışıyorum — finans, ticaret, stok ve personel süreçlerini tek yerde toplayan, on-premise bir ERP.
 
-Karmaşık iş ihtiyaçlarını anlaşılır, sürdürülebilir ve kullanışlı yazılım çözümlerine dönüştürmeyi hedefliyorum.
-
-- 🚀 **Üzerinde çalıştığım proje:** RasPel ERP
-- 🧩 **İlgi alanlarım:** Backend geliştirme, veritabanı tasarımı ve yazılım mimarisi
-- 💻 **Çalıştığım teknolojiler:** Java, Spring Boot, PostgreSQL, React ve Docker
-- 🌱 **Gelişim hedefim:** Daha iyi mimariler tasarlamak ve kaliteli yazılım ürünleri geliştirmek
-- 🎯 **Amacım:** Gerçek problemlere çözüm sunan, bakımı kolay ve ölçeklenebilir uygulamalar geliştirmek
+Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **Docker ile tek komut kurulum** ve **React arayüzler** üzerine gidiyorum.
 
 ---
 
-## 🚀 Öne Çıkan Projeler
+## Öne çıkan projeler
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 RasPel ERP</h3>
-      İşletmelerin iş süreçlerini yönetmeye yönelik ERP projesi.
+      <a href="https://github.com/Rasimtuzluoglu/raspel-erp">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=raspel-erp&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="RasPel ERP" />
+      </a>
+      <br/>
+      KOBİ'ler için on-premise ERP: finans, ticaret, stok ve iş gücü yönetimi.
       <br/><br/>
-      <b>Odak alanları</b>
-      <ul>
-        <li>Finansal ve ticari işlemler</li>
-        <li>Stok ve envanter yönetimi</li>
-        <li>İş süreçlerinin dijitalleştirilmesi</li>
-      </ul>
-      <b>Teknolojiler:</b> Java · Spring Boot · PostgreSQL
-      <br/><br/>
-      <a href="https://github.com/Rasimtuzluoglu/raspel-erp">Repository'yi incele →</a>
+      <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 RasPel Fin</h3>
-      Finansal işlemleri düzenlemeye yönelik finans yönetimi projesi.
+      <a href="https://github.com/Rasimtuzluoglu/toyo">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=toyo&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="Toyo" />
+      </a>
+      <br/>
+      Yetkili servis için yerel ağda çalışan servis, cari hesap, tahsilat ve randevu uygulaması.
       <br/><br/>
-      <b>Odak alanları</b>
-      <ul>
-        <li>Gider takibi</li>
-        <li>Kredi kartı yönetimi</li>
-        <li>Bütçe ve finansal hatırlatmalar</li>
-      </ul>
-      <b>Teknoloji:</b> Java
-      <br/><br/>
-      <a href="https://github.com/Rasimtuzluoglu/raspel-fin">Repository'yi incele →</a>
+      <code>Java 21</code> <code>Spring Boot</code> <code>Thymeleaf</code> <code>PostgreSQL</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 TheMoviA</h3>
-      Film ve dizi keşfi alanındaki yazılım projem.
+      <a href="https://github.com/Rasimtuzluoglu/rasify">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=rasify&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="Rasify" />
+      </a>
+      <br/>
+      YouTube bağlantılarını topluca MP3'e çeviren, Docker'da çalışan hafif bir web uygulaması.
       <br/><br/>
-      <a href="https://github.com/Rasimtuzluoglu/TheMoviA">Repository'yi incele →</a>
+      <code>Python</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ Diğer Projeler</h3>
-      Geliştirme çalışmalarımı, deneylerimi ve diğer projelerimi keşfet.
+      <a href="https://github.com/Rasimtuzluoglu/raspel-fin">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=raspel-fin&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="RasPel Fin" />
+      </a>
+      <br/>
+      Kredi kartı takibi, gider yönetimi, departman bütçeleri ve finansal hatırlatmalar.
       <br/><br/>
-      <a href="https://github.com/Rasimtuzluoglu?tab=repositories">Tüm repository'lerim →</a>
+      <code>Java</code>
     </td>
   </tr>
 </table>
 
+<sub>Diğer çalışmalar: <a href="https://github.com/Rasimtuzluoglu/TheMoviA">TheMoviA</a> · <a href="https://github.com/Rasimtuzluoglu/raspel3">raspel3</a> · <a href="https://github.com/Rasimtuzluoglu?tab=repositories">tüm repolar</a></sub>
+
 ---
 
-## 🧰 Teknolojiler ve Araçlar
+## Nasıl çalışıyorum
+
+- **Önce problem, sonra teknoloji.** Kullanılmayan özellik eklemek yerine süreci sadeleştiriyorum.
+- **On-premise öncelikli.** Verinin müşteride kaldığı, dış servise bağımlı olmayan kurulumlar.
+- **Tek komutla ayağa kalkmalı.** `docker compose up` dışında bir adım bırakmamaya çalışıyorum.
+
+---
+
+## Teknolojiler
 
 <div align="center">
 
-### ☕ Backend Geliştirme
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" alt="Java, Spring Boot, Hibernate, Maven" />
-
-<p>
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
-</p>
-
-### ⚛️ Frontend Geliştirme
-
-<img src="https://skillicons.dev/icons?i=react,typescript,javascript,vite,tailwind,redux" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS ve Redux" />
-
-<p>
-  <img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-### 🗄️ Veritabanı ve Veri Yönetimi
-
-<img src="https://skillicons.dev/icons?i=postgres,redis" alt="PostgreSQL ve Redis" />
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-
-### 🧪 Test ve API Dokümantasyonu
-
-<p>
-  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit" />
-  <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square&logo=java&logoColor=white" alt="Mockito" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger ve OpenAPI" />
-</p>
-
-### 🐳 DevOps ve Geliştirme Araçları
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,githubactions" alt="Docker, Git, GitHub, Linux, Nginx ve GitHub Actions" />
-
-<p>
-  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,hibernate,maven" alt="Java, Spring, PostgreSQL, Docker, Hibernate, Maven" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,typescript,tailwind,git,github,linux,nginx" alt="React, TypeScript, Tailwind, Git, GitHub, Linux, Nginx" />
 
 </div>
 
 ---
 
-## 🤝 İletişim
-
-Yeni fikirler, yazılım projeleri ve bilgi paylaşımı için bağlantı kurmaya açığım.
+## GitHub
 
 <div align="center">
 
-  <a href="https://github.com/Rasimtuzluoglu">
-    <img src="https://img.shields.io/badge/GitHub-Profili%20Ziyaret%20Et-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/rasimtuzluoglu311/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ba%C4%9Flan-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rasimtuzluoglu&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="GitHub istatistikleri" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rasimtuzluoglu&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=2563EB&text_color=8B949E" alt="En çok kullanılan diller" />
+
+</div>
+
+---
+
+## İletişim
+
+Yeni fikirler, iş uygulamaları ve teknik sohbetler için açığım.
+
+<div align="center">
+
+  <a href="https://github.com/Rasimtuzluoglu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/rasimtuzluoglu311/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
   <br/><br/>
 
-  <i>Her commit bir adım, her proje yeni bir deneyim. 🚀</i>
+  <sub>Türkiye · Hatay</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0D1117&height=100&section=footer" width="100%" alt="Profil alt bannerı" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:172554,100:0D1117&height=110&section=footer" width="100%" alt="" />
