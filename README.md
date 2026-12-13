@@ -1,10 +1,10 @@
-<div align="center">
+﻿<div align="center">
 
-  <img src="./assets/hero.png" width="100%" alt="Rasim Tuzluoğlu — Junior Full Stack Developer" />
+  <img src="./assets/hero-v2.png" width="100%" alt="Rasim TuzluoÄŸlu â€” Junior Full Stack Developer" />
 
   <br/>
 
-  <b>Küçük ve orta ölçekli işletmelerin iş süreçlerini dijitalleştiren, kendi sunucusunda çalışan uygulamalar geliştiriyorum.</b>
+  <b>KÃ¼Ã§Ã¼k ve orta Ã¶lÃ§ekli iÅŸletmelerin iÅŸ sÃ¼reÃ§lerini dijitalleÅŸtiren, kendi sunucusunda Ã§alÄ±ÅŸan uygulamalar geliÅŸtiriyorum.</b>
 
   <br/><br/>
 
@@ -15,15 +15,15 @@
 
 ---
 
-### Şu an
+### Åu an
 
-**RasPel ERP** üzerinde çalışıyorum — finans, ticaret, stok ve personel süreçlerini tek yerde toplayan, on-premise bir ERP.
+**RasPel ERP** Ã¼zerinde Ã§alÄ±ÅŸÄ±yorum â€” finans, ticaret, stok ve personel sÃ¼reÃ§lerini tek yerde toplayan, on-premise bir ERP.
 
-Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **Docker ile tek komut kurulum** ve **React arayüzler** üzerine gidiyorum.
+Son dÃ¶nemde aÄŸÄ±rlÄ±klÄ± olarak **Spring Boot ile veri modeli tasarÄ±mÄ±**, **Docker ile tek komut kurulum** ve **React arayÃ¼zler** Ã¼zerine gidiyorum.
 
 ---
 
-## Öne çıkan projeler
+## Ã–ne Ã§Ä±kan projeler
 
 <table>
   <tr>
@@ -32,7 +32,7 @@ Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=raspel-erp&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="RasPel ERP" />
       </a>
       <br/>
-      KOBİ'ler için on-premise ERP: finans, ticaret, stok ve iş gücü yönetimi.
+      KOBÄ°'ler iÃ§in on-premise ERP: finans, ticaret, stok ve iÅŸ gÃ¼cÃ¼ yÃ¶netimi.
       <br/><br/>
       <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
@@ -41,7 +41,7 @@ Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=toyo&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="Toyo" />
       </a>
       <br/>
-      Yetkili servis için yerel ağda çalışan servis, cari hesap, tahsilat ve randevu uygulaması.
+      Yetkili servis iÃ§in yerel aÄŸda Ã§alÄ±ÅŸan servis, cari hesap, tahsilat ve randevu uygulamasÄ±.
       <br/><br/>
       <code>Java 21</code> <code>Spring Boot</code> <code>Thymeleaf</code> <code>PostgreSQL</code>
     </td>
@@ -52,7 +52,7 @@ Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=rasify&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="Rasify" />
       </a>
       <br/>
-      YouTube bağlantılarını topluca MP3'e çeviren, Docker'da çalışan hafif bir web uygulaması.
+      YouTube baÄŸlantÄ±larÄ±nÄ± topluca MP3'e Ã§eviren, Docker'da Ã§alÄ±ÅŸan hafif bir web uygulamasÄ±.
       <br/><br/>
       <code>Python</code> <code>Docker</code>
     </td>
@@ -61,28 +61,28 @@ Son dönemde ağırlıklı olarak **Spring Boot ile veri modeli tasarımı**, **
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rasimtuzluoglu&repo=raspel-fin&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=8B949E" alt="RasPel Fin" />
       </a>
       <br/>
-      Kredi kartı takibi, gider yönetimi, departman bütçeleri ve finansal hatırlatmalar.
+      Kredi kartÄ± takibi, gider yÃ¶netimi, departman bÃ¼tÃ§eleri ve finansal hatÄ±rlatmalar.
       <br/><br/>
       <code>Java</code>
     </td>
   </tr>
 </table>
 
-<sub>Diğer çalışmalar: <a href="https://github.com/Rasimtuzluoglu/TheMoviA">TheMoviA</a> · <a href="https://github.com/Rasimtuzluoglu/raspel3">raspel3</a> · <a href="https://github.com/Rasimtuzluoglu?tab=repositories">tüm repolar</a></sub>
+<sub>DiÄŸer Ã§alÄ±ÅŸmalar: <a href="https://github.com/Rasimtuzluoglu/TheMoviA">TheMoviA</a> Â· <a href="https://github.com/Rasimtuzluoglu/raspel3">raspel3</a> Â· <a href="https://github.com/Rasimtuzluoglu?tab=repositories">tÃ¼m repolar</a></sub>
 
 ---
 
-## Nasıl çalışıyorum
+## NasÄ±l Ã§alÄ±ÅŸÄ±yorum
 
-- **Önce problem, sonra teknoloji.** Kullanılmayan özellik eklemek yerine süreci sadeleştiriyorum.
-- **On-premise öncelikli.** Verinin müşteride kaldığı, dış servise bağımlı olmayan kurulumlar.
-- **Tek komutla ayağa kalkmalı.** `docker compose up` dışında bir adım bırakmamaya çalışıyorum.
+- **Ã–nce problem, sonra teknoloji.** KullanÄ±lmayan Ã¶zellik eklemek yerine sÃ¼reci sadeleÅŸtiriyorum.
+- **On-premise Ã¶ncelikli.** Verinin mÃ¼ÅŸteride kaldÄ±ÄŸÄ±, dÄ±ÅŸ servise baÄŸÄ±mlÄ± olmayan kurulumlar.
+- **Tek komutla ayaÄŸa kalkmalÄ±.** `docker compose up` dÄ±ÅŸÄ±nda bir adÄ±m bÄ±rakmamaya Ã§alÄ±ÅŸÄ±yorum.
 
 ### Neden on-premise?
 
-Küçük işletmelerin çoğu, verisini bir bulut sağlayıcıya taşımak istemiyor; istese de bunun maliyetini ve riskini yönetecek ekibi yok. Ben bu boşluğa çalışıyorum: kendi sunucusunda çalışan, kurulumu tek komut olan, sahibinin anlayabileceği sistemler.
+KÃ¼Ã§Ã¼k iÅŸletmelerin Ã§oÄŸu, verisini bir bulut saÄŸlayÄ±cÄ±ya taÅŸÄ±mak istemiyor; istese de bunun maliyetini ve riskini yÃ¶netecek ekibi yok. Ben bu boÅŸluÄŸa Ã§alÄ±ÅŸÄ±yorum: kendi sunucusunda Ã§alÄ±ÅŸan, kurulumu tek komut olan, sahibinin anlayabileceÄŸi sistemler.
 
-Bu bir teknoloji tercihi değil, **kapsam tercihi**. Daha az özellik, daha az bağımlılık, daha uzun ömür.
+Bu bir teknoloji tercihi deÄŸil, **kapsam tercihi**. Daha az Ã¶zellik, daha az baÄŸÄ±mlÄ±lÄ±k, daha uzun Ã¶mÃ¼r.
 
 ---
 
@@ -98,9 +98,9 @@ Bu bir teknoloji tercihi değil, **kapsam tercihi**. Daha az özellik, daha az b
 
 ---
 
-## İletişim
+## Ä°letiÅŸim
 
-Yeni fikirler, iş uygulamaları ve teknik sohbetler için açığım.
+Yeni fikirler, iÅŸ uygulamalarÄ± ve teknik sohbetler iÃ§in aÃ§Ä±ÄŸÄ±m.
 
 <div align="center">
 
@@ -109,8 +109,8 @@ Yeni fikirler, iş uygulamaları ve teknik sohbetler için açığım.
 
   <br/><br/>
 
-  <sub>Türkiye · Hatay</sub>
+  <sub>TÃ¼rkiye Â· Hatay</sub>
 
 </div>
 
-<img src="./assets/footer.png" width="100%" alt="Rasim Tuzluoğlu — github.com/Rasimtuzluoglu" />
+<img src="./assets/footer-v2.png" width="100%" alt="Rasim TuzluoÄŸlu â€” github.com/Rasimtuzluoglu" />
