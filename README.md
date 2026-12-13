@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:172554,100:2563EB&height=210&section=header&text=Rasim%20Tuzluo%C4%9Flu&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Backend%20%C2%B7%20Java%20%26%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=16&descAlignY=58&descColor=BFDBFE" width="100%" alt="Rasim Tuzluoğlu" />
+  <img src="./assets/hero.png" width="100%" alt="Rasim Tuzluoğlu — Backend Engineer, Hatay" />
 
   <br/>
 
@@ -118,4 +118,4 @@ Yeni fikirler, iş uygulamaları ve teknik sohbetler için açığım.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:172554,100:0D1117&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/footer.png" width="100%" alt="Rasim Tuzluoğlu — github.com/Rasimtuzluoglu" />
