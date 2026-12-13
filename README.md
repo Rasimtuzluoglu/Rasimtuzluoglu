@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/hero-v2.png" width="100%" alt="Rasim Tuzluoğlu — Junior Full Stack Developer" />
+  <img src="./assets/hero-v3.png" width="100%" alt="Rasim Tuzluoğlu — Junior Full Stack Developer" />
 
   <br/>
 
@@ -113,4 +113,4 @@ Yeni fikirler, iş uygulamaları ve teknik sohbetler için açığım.
 
 </div>
 
-<img src="./assets/footer-v2.png" width="100%" alt="Rasim Tuzluoğlu — github.com/Rasimtuzluoglu" />
+<img src="./assets/footer-v3.png" width="100%" alt="Rasim Tuzluoğlu — github.com/Rasimtuzluoglu" />
